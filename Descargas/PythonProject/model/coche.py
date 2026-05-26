@@ -6,6 +6,7 @@ class Coche:
         self.modelo = modelo
         self.velocidad = 0
         self.recorrido = 0  # contador en metros
+        self.gasolina = 50.0
 
     def acelerar(self, incremento):
         """Aumenta la velocidad actual"""
@@ -26,5 +27,10 @@ class Coche:
         """Devuelve el total acumulado"""
         return self.recorrido
 
+    def cargar_gasolina(self, litros):
+        """Añade litros al depósito de gasolina"""
+        if litros > 0:
+            self.gasolina += litros
+
     def __str__(self):
-        return f"{self.marca} {self.modelo} | Vel: {self.velocidad} km/h | Recorrido: {self.recorrido} m"
+        return f"{self.marca} {self.modelo} | Vel: {self.velocidad} km/h | Recorrido: {self.recorrido} m | Gasolina: {self.gasolina:.1f} L"

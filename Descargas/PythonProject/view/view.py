@@ -6,8 +6,9 @@ class View:
         print("1. Acelerar")
         print("2. Frenar")
         print("3. Avanzar (metros)")
-        print("4. Ver estado")
-        print("5. Salir")
+        print("4. Cargar gasolina (litros)")
+        print("5. Ver estado")
+        print("6. Salir")
         return input("Opción: ")
 
     def pedir_datos_coche(self):
